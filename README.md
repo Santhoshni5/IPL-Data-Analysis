@@ -29,6 +29,8 @@ The IPL Data Analysis Dashboard is an interactive data visualization project dev
 
 ## 📁 Project File
 **IPL Project.pbix** – Power BI dashboard file.
+## 📸 Dashboard Preview
+![IPL Dashboard](IPL-Dashboard.png)
 
 ## 👩‍💻 Author
 **Santhoshni A**
